@@ -1,6 +1,6 @@
 # Sartonero: testo completo per motori di ricerca e assistenti
 
-Fonte ufficiale: https://sartonero.it/ · Aggiornato: 2026-11-12 · Lingua: italiano
+Fonte ufficiale: https://sartonero.it/ · Aggiornato: 2026-12-15 · Lingua: italiano
 
 ## Cos'è
 Sartonero è un gestionale in cloud per negozi di abbigliamento, da uno a tre punti vendita: va bene per un solo negozio ed è pensato anche per chi ne ha due o tre. Si usa dal browser di computer, tablet e telefono, senza programmi da installare, e sul telefono si aggiunge alla schermata Home come un'app. È un prodotto di EMC Digital Solutions di Enrico Maria Caruso (Sicilia). È nato dietro la cassa di un vero negozio di abbigliamento con due punti vendita in Sicilia.
@@ -23,7 +23,7 @@ Sartonero è un gestionale in cloud per negozi di abbigliamento, da uno a tre pu
 - App installabile su telefono e tablet con il nome e l'icona del negozio.
 
 ## Cosa non c'è ancora
-- Collegamento alla stampante fiscale (registratore telematico): in arrivo, non ancora disponibile. Oggi lo scontrino fiscale si emette con il proprio registratore; Sartonero stampa lo scontrino di cortesia e lo scontrino regalo.
+- Collegamento alla stampante fiscale (registratore telematico): attivo, in uso dal dicembre 2026 in due negozi di abbigliamento in Sicilia. Con i registratori telematici Epson collegati alla rete del negozio (FP-81 II RT, FP-90 III RT, TM-T800F) Sartonero emette scontrino, documento di reso, annullo, lettura e chiusura giornaliera; serve un computer Windows alla cassa con il programma ponte gratuito, anche con Windows 7. Altre marche oggi non sono collegabili: lì lo scontrino si emette sul proprio registratore e Sartonero stampa lo scontrino di cortesia e lo scontrino regalo.
 
 ## Come si parte e assistenza
 Partenza assistita: configurazione dei negozi e degli utenti, import del catalogo anche da file CSV e formazione del personale fatte da EMC Digital Solutions. Assistenza via email entro un giorno lavorativo. Prezzo: abbonamento tutto incluso, senza costi di attivazione: € 39 al mese + IVA oppure € 390 l'anno + IVA (due mesi regalati) con il primo negozio compreso; ogni negozio in più € 19 al mese o € 190 l'anno + IVA. Compresi aggiornamenti, copie di sicurezza, correzione degli errori e assistenza su WhatsApp ed email senza limiti di ore (risposta di solito in giornata, entro un giorno lavorativo; chiamate e videochiamate su appuntamento, niente centralino). A parte, su preventivo, solo i lavori che non sono assistenza (nuovi cataloghi dopo l'avvio, formazione di personale nuovo, configurazioni su misura). Mensile senza vincolo; annuale pagato in anticipo con avviso 30 giorni prima della scadenza. Prova gratuita 30 giorni senza carta; chi sceglie l'annuale entro la prova ha in regalo il mese successivo. Per le aziende in regime ordinario l'IVA è di norma detraibile e il canone deducibile (da verificare con il proprio commercialista). Alla fine dell'abbonamento il gestionale resta in sola lettura per 12 mesi con i dati esportabili. Dettagli: https://sartonero.it/prezzi.html
@@ -59,7 +59,7 @@ Ogni negozio vede solo i propri dati, gli accessi sono separati per ruolo e ogni
 Sì. Dalle impostazioni puoi scaricare in qualsiasi momento tutti i dati del negozio in file CSV, apribili con Excel: i dati restano tuoi.
 
 ### Funziona con la stampante fiscale?
-Oggi Sartonero stampa le etichette con il codice a barre e la scontrino di cortesia. Il collegamento con la stampante fiscale è in collaudo e arriverà a breve.
+Sì, con i registratori telematici Epson collegati alla rete del negozio (FP-81 II RT, FP-90 III RT, TM-T800F): Sartonero emette scontrino, documento di reso, annullo, lettura e chiusura direttamente sul registratore, dal computer Windows della cassa con un piccolo programma gratuito, anche con Windows 7. Con registratori di altre marche Sartonero si usa accanto al registratore e stampa lo scontrino di cortesia; stampa sempre anche le etichette con il codice a barre.
 
 ### Quanto tempo serve per partire?
 Pochi giorni. Configuriamo noi negozi, utenti e commesse, importiamo il catalogo anche da file CSV e formiamo il personale. Il tour guidato accompagna titolare e commesse nei primi giorni.
@@ -186,7 +186,7 @@ Quelle reali del momento della vendita. Una vendita della sera inviata la mattin
 No, il reso richiede la connessione perché deve controllare la vendita originale e quanto è già stato reso. Le vendite, invece, si fanno anche offline.
 
 #### La cassa è collegata alla stampante fiscale?
-Il collegamento alla stampante fiscale è in arrivo. Oggi lo scontrino fiscale si emette con il registratore telematico del negozio, mentre Sartonero stampa lo scontrino di cortesia e lo scontrino regalo.
+Sì, se il registratore telematico è un Epson collegato alla rete del negozio: lo scontrino fiscale parte da Sartonero. Quando cade internet la cassa continua a registrare le vendite; gli scontrini fiscali si emettono dal gestionale quando torna la rete, oppure, se serve subito, li batti sul registratore. Con registratori di altre marche Sartonero stampa lo scontrino di cortesia e lo scontrino regalo.
 
 #### Serve installare un programma sul computer della cassa?
 No. Sartonero funziona dal browser di computer, tablet e telefono; su telefono e tablet si può aggiungere alla schermata Home come un'app.
@@ -206,7 +206,7 @@ Dipende soprattutto dal catalogo. Se gli articoli si possono importare da un fil
 Quasi sempre sì, se il vecchio programma esporta in CSV o in Excel. Verifica che il nuovo gestionale importi una riga per variante, con taglia, colore e codice a barre, e mostri gli errori prima di confermare.
 
 #### Il gestionale deve essere collegato al registratore telematico?
-Non è indispensabile: molti negozi emettono lo scontrino fiscale con il registratore e usano il gestionale per magazzino e incassi. Il collegamento evita di battere due volte la vendita, quindi chiedi per iscritto se c'è già o quando arriverà.
+Non è indispensabile: molti negozi emettono lo scontrino fiscale con il registratore e usano il gestionale per magazzino e incassi. Il collegamento però evita di battere due volte la vendita, quindi chiedi per iscritto con quali modelli funziona già oggi. Sartonero lo fa con i registratori telematici Epson collegati in rete.
 
 #### Cosa devo provare durante la demo di un gestionale?
 I casi difficili del tuo negozio: un cambio taglia con differenza da pagare, un reso tra negozi, una vendita senza internet, una gift card usata in parte, la chiusura della giornata e l'export dei dati.
@@ -253,7 +253,7 @@ No. Configurazione, import del catalogo, formazione del personale e assistenza v
 No. Ti formiamo noi su Sartonero e su come presentarlo ai negozianti. Serve conoscere i negozi e saperci parlare: la parte tecnica è nostra.
 
 #### Sartonero sostituisce il registratore di cassa?
-No, lo affianca: oggi lo scontrino fiscale si emette con il registratore del negozio e Sartonero gestisce cassa, magazzino e clienti. Il collegamento con la stampante fiscale è in arrivo. Per chi vende registratori di cassa è un servizio in più da proporre, non un concorrente.
+No, lo comanda: con i registratori telematici Epson collegati alla rete del negozio lo scontrino fiscale parte da Sartonero, che gestisce anche cassa, magazzino e clienti. Il registratore resta necessario, e reparti e aliquote li programma sempre il tecnico. Per chi vende e assiste registratori di cassa è un servizio in più da proporre, non un concorrente.
 
 #### Posso provare Sartonero prima di candidarmi?
 Sì. Il negozio dimostrativo è pubblico su demo.sartonero.it: si entra con un clic come titolare o come commessa e si può fare anche una vendita. Ogni notte la demo torna come nuova.
@@ -320,16 +320,16 @@ Questa guida è un aiuto pratico per organizzare la conta e non sostituisce le i
 abbonamento tutto incluso, senza costi di attivazione: € 39 al mese + IVA oppure € 390 l'anno + IVA (due mesi regalati) con il primo negozio compreso; ogni negozio in più € 19 al mese o € 190 l'anno + IVA. Compresi aggiornamenti, copie di sicurezza, correzione degli errori e assistenza su WhatsApp ed email senza limiti di ore (risposta di solito in giornata, entro un giorno lavorativo; chiamate e videochiamate su appuntamento, niente centralino). A parte, su preventivo, solo i lavori che non sono assistenza (nuovi cataloghi dopo l'avvio, formazione di personale nuovo, configurazioni su misura). Mensile senza vincolo; annuale pagato in anticipo con avviso 30 giorni prima della scadenza. Prova gratuita 30 giorni senza carta; chi sceglie l'annuale entro la prova ha in regalo il mese successivo. Per le aziende in regime ordinario l'IVA è di norma detraibile e il canone deducibile (da verificare con il proprio commercialista). Alla fine dell'abbonamento il gestionale resta in sola lettura per 12 mesi con i dati esportabili. Dettagli: https://sartonero.it/prezzi.html
 
 ## Gestionale e registratore telematico (https://sartonero.it/registratore-telematico-gestionale.html)
-Il registratore telematico emette lo scontrino fiscale (documento commerciale), memorizza i corrispettivi e li invia all'Agenzia delle Entrate; il gestionale tiene magazzino per taglia e colore, incassi, resi e chiusura. Oggi con Sartonero il negozio emette lo scontrino fiscale con il proprio registratore e registra la vendita nel gestionale, che stampa lo scontrino di cortesia e lo scontrino regalo (non fiscali). La chiusura si fa quadrare confrontando i totali per forma di pagamento e il numero delle vendite. Il collegamento diretto è in collaudo e toglierà la doppia digitazione; è pensato per i registratori Epson collegati in rete, per le altre marche si verifica caso per caso. Il collegamento tra POS e registratore e il codice lotteria riguardano il registratore, non il gestionale.
+Il registratore telematico emette lo scontrino fiscale (documento commerciale), memorizza i corrispettivi e li invia all'Agenzia delle Entrate; il gestionale tiene magazzino per taglia e colore, incassi, resi e chiusura. Con Sartonero, con i registratori telematici Epson collegati alla rete del negozio (FP-81 II RT, FP-90 III RT, TM-T800F), lo scontrino fiscale parte dal gestionale: la commessa registra la vendita e il registratore stampa e trasmette, senza doppia digitazione; dal gestionale partono anche documento di reso (con il riferimento allo scontrino originale), annullo nello stesso giorno, lettura e chiusura giornaliera. Serve il cavo di rete sul registratore e, sul computer Windows della cassa (anche Windows 7), il programma ponte gratuito scaricabile da Impostazioni › Collegamento cassa, con «Trova cassa» che cerca il registratore nella rete. Reparti e aliquote li programma il tecnico. Con registratori di altre marche, oggi non collegabili, il negozio batte lo scontrino sul proprio registratore e il gestionale stampa lo scontrino di cortesia e lo scontrino regalo (non fiscali); la chiusura si fa quadrare confrontando i totali per forma di pagamento e il numero delle vendite. Il codice lotteria oggi non si inserisce da Sartonero; il collegamento tra POS e registratore riguarda il registratore, non il gestionale.
 
 ## Saldi nel negozio di abbigliamento (https://sartonero.it/saldi-negozio-abbigliamento.html)
 Le date dei saldi le fissano le Regioni: in generale i saldi invernali partono nei primi giorni di gennaio e quelli estivi a inizio luglio, con durata fino a 60 giorni secondo la Regione; le date si verificano sul sito della Regione, della Camera di Commercio o dell'associazione di categoria. Il cartellino indica prezzo normale, sconto in percentuale e prezzo finale, e il capo si vende al prezzo esposto. Il cambio di un capo non difettoso è una cortesia del negozio, mentre la garanzia legale vale anche in saldo. In Sartonero lo sconto si imposta in blocco per marchio, categoria o singoli prodotti, con date di inizio e fine; la cassa mostra il prezzo scontato leggendo il codice a barre di sempre, e il report Margini e invenduto indica quali capi scontare.
 
 ## Alternative al gestionale per negozio di abbigliamento (https://sartonero.it/alternative-gestionale-negozio-abbigliamento.html)
-La guida divide i gestionali in quattro famiglie (cassa generica in cloud, gestionale di fatturazione con magazzino, gestionale verticale per la moda, piattaforma e-commerce con cassa) e confronta Cassa in Cloud Retail, Tilby, Danea Easyfatt, Loyverse, Shopify POS e Sartonero usando solo i dati delle pagine ufficiali verificati l'11-12 novembre 2026. Sartonero: € 39 al mese o € 390 l'anno + IVA con il primo negozio, € 19 al mese o € 190 l'anno per ogni negozio in più, assistenza senza limiti di ore; taglie e colori con codice a barre; da 1 a 3 negozi; gift card vendute anche dal sito del negozio; cassa che vende senza internet. Il collegamento al registratore telematico è in collaudo, ed è il punto in cui altri programmi oggi sono avanti. Sartonero non è indicato per chi vende soprattutto online, per chi ha bisogno subito del registratore collegato, per chi ha più di 3 negozi o un franchising, e per chi vuole la fatturazione elettronica nello stesso programma: Sartonero non la emette.
+La guida divide i gestionali in quattro famiglie (cassa generica in cloud, gestionale di fatturazione con magazzino, gestionale verticale per la moda, piattaforma e-commerce con cassa) e confronta Cassa in Cloud Retail, Tilby, Danea Easyfatt, Loyverse, Shopify POS e Sartonero usando solo i dati delle pagine ufficiali verificati l'11-12 novembre 2026. Sartonero: € 39 al mese o € 390 l'anno + IVA con il primo negozio, € 19 al mese o € 190 l'anno per ogni negozio in più, assistenza senza limiti di ore; taglie e colori con codice a barre; da 1 a 3 negozi; gift card vendute anche dal sito del negozio; cassa che vende senza internet. Sartonero si collega ai registratori telematici Epson in rete; Cassa in Cloud e Tilby documentano un elenco di modelli più lungo. Sartonero non è indicato per chi vende soprattutto online, per chi ha un registratore di un'altra marca e vuole lo scontrino dal gestionale, per chi ha più di 3 negozi o un franchising, e per chi vuole la fatturazione elettronica nello stesso programma: Sartonero non la emette.
 
 ## Chi siamo (https://sartonero.it/chi-siamo.html)
-Sartonero è sviluppato in Sicilia da Enrico Maria Caruso, sviluppatore e docente, con EMC Digital Solutions, insieme a un negozio di abbigliamento con due punti vendita in Sicilia, e migliorato ogni settimana con chi lo usa. Principi: i dati restano del negozio (esportazione sempre disponibile, server in Unione Europea); si parla con una persona, con risposta entro un giorno lavorativo; si dice con sincerità se Sartonero non fa per il negozio; si dichiara cosa è pronto e cosa è in collaudo.
+Sartonero è sviluppato in Sicilia da Enrico Maria Caruso, sviluppatore e docente, con EMC Digital Solutions, insieme a un negozio di abbigliamento con due punti vendita in Sicilia, e migliorato ogni settimana con chi lo usa. Principi: i dati restano del negozio (esportazione sempre disponibile, server in Unione Europea); si parla con una persona, con risposta entro un giorno lavorativo; si dice con sincerità se Sartonero non fa per il negozio; si dichiara cosa è pronto e cosa ancora no.
 
 ## Video di presentazione (https://sartonero.it/video.html)
 Sartonero in 90 secondi (1:31), anche su YouTube: https://www.youtube.com/watch?v=gALCCHi0P5Q · versione verticale da 41 secondi: https://youtube.com/shorts/O3BdYy_KKw0
@@ -361,7 +361,7 @@ Capitoli:
 20. Utenti, commesse e ruoli (https://sartonero.it/manuale.html#utenti)
 21. Impostazioni (https://sartonero.it/manuale.html#impostazioni)
 22. I tuoi dati e sicurezza (https://sartonero.it/manuale.html#dati)
-23. In arrivo (https://sartonero.it/manuale.html#in-arrivo)
+23. Stampante fiscale (https://sartonero.it/manuale.html#stampante-fiscale)
 24. Assistenza e domande frequenti (https://sartonero.it/manuale.html#assistenza)
 
 ### 1. Introduzione
@@ -591,7 +591,7 @@ In Vendite › Vendite filtri per periodo (dal/al) e cerchi per codice. Se leggi
 ### 8. Scontrino e scontrino regalo
 #### Scontrino di cortesia
 
-Dopo la registrazione si apre la scheda della vendita: premi «Stampa scontrino». Se il titolare ha attivato la stampa automatica, lo scontrino parte da solo. Lo scontrino stampato dal gestionale è un documento di cortesia, non fiscale: il collegamento alla stampante fiscale è descritto nel capitolo 23.
+Dopo la registrazione si apre la scheda della vendita: premi «Stampa scontrino». Se il titolare ha attivato la stampa automatica, lo scontrino parte da solo. Se il negozio ha collegato il registratore telematico Epson, lo scontrino è quello fiscale e lo stampa il registratore; altrimenti lo scontrino stampato dal gestionale è un documento di cortesia, non fiscale. Il collegamento è descritto nel capitolo 23.
 
 #### Scontrino regalo
 
@@ -973,10 +973,17 @@ I dati restano del negozio e si possono portare via in qualsiasi momento.
 
 - Copia di sicurezza automatica ogni notte, verificata e conservata per 30 giorni, più una copia mensile conservata per un anno.
 
-### 23. In arrivo
-#### Collegamento alla stampante fiscale In arrivo
+### 23. Stampante fiscale
+#### Collegamento al registratore telematico Epson
 
-Il collegamento diretto tra la cassa e la stampante fiscale (il registratore telematico che invia i corrispettivi all'Agenzia delle Entrate), con emissione dello scontrino fiscale e del documento di reso dal gestionale, è in arrivo e non è ancora disponibile. Nel frattempo lo scontrino fiscale si emette con il proprio registratore e il gestionale stampa lo scontrino di cortesia.
+Sartonero emette direttamente sul registratore telematico (la stampante fiscale che invia i corrispettivi all'Agenzia delle Entrate) lo scontrino della vendita, il documento di reso, l'annullo, la lettura e la chiusura giornaliera. Funziona con i registratori telematici Epson collegati alla rete del negozio: FP-81 II RT, FP-90 III RT e TM-T800F, con il servizio web della stampante attivo.
+
+1. Collega il registratore alla rete del negozio con il cavo di rete (il solo cavo USB non basta).
+2. Il titolare apre Impostazioni › Collegamento cassa, sceglie il negozio e scarica il kit per Windows, con la guida da stampare.
+3. Sul computer della cassa installa il programma ponte come spiegato nella guida: va bene anche un computer con Windows 7. «Trova cassa», nel kit, cerca il registratore nella rete e ne legge indirizzo e matricola.
+4. Scrive indirizzo e matricola in Sartonero e preme «Prova collegamento»; poi una lettura per verificare che stampi.
+
+Reparti e aliquote del registratore li programma il tecnico che lo assiste. Se qualcosa non va, dalla pagina Assistenza si avvia una diagnosi che vediamo anche noi. Con registratori di altre marche, oggi non collegabili, lo scontrino fiscale si emette sul registratore e il gestionale stampa lo scontrino di cortesia.
 
 ### 24. Assistenza e domande frequenti
 #### Chiedere aiuto

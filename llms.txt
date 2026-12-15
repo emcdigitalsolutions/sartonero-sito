@@ -1,6 +1,6 @@
 # Sartonero
 
-Aggiornato: 2026-11-12 · Lingua: italiano · Sito: https://sartonero.it/
+Aggiornato: 2026-12-15 · Lingua: italiano · Sito: https://sartonero.it/
 
 > Sartonero è un gestionale in cloud per negozi di abbigliamento, da uno a tre punti vendita. Funziona dal browser di computer, tablet e telefono, in italiano, e si installa come app sul telefono. È un prodotto di EMC Digital Solutions (Enrico Maria Caruso, Sicilia), nato in un vero negozio di abbigliamento con due punti vendita in Sicilia.
 
@@ -20,7 +20,7 @@ Aggiornato: 2026-11-12 · Lingua: italiano · Sito: https://sartonero.it/
 - App installabile su telefono e tablet con il nome e l'icona del negozio.
 
 ## Cosa non fa ancora
-- Il collegamento alla stampante fiscale (registratore telematico) è in arrivo: oggi lo scontrino fiscale si emette con il proprio registratore e Sartonero stampa lo scontrino di cortesia e lo scontrino regalo.
+- Collegamento diretto alla stampante fiscale (registratore telematico), in uso dal dicembre 2026 in due negozi: con i registratori telematici Epson collegati alla rete del negozio (FP-81 II RT, FP-90 III RT, TM-T800F) Sartonero emette scontrino, documento di reso, annullo, lettura e chiusura giornaliera. Serve un computer Windows alla cassa con un piccolo programma ponte gratuito, anche con Windows 7. Altre marche (RCH, Custom, Ditron, Olivetti) oggi non sono collegabili: lì lo scontrino si emette sul registratore e Sartonero stampa lo scontrino di cortesia e lo scontrino regalo.
 
 ## Come si parte
 Partenza assistita: configurazione del negozio, import del catalogo e formazione del personale fatte da noi; assistenza via email entro un giorno lavorativo. Prezzo: abbonamento tutto incluso, senza costi di attivazione: € 39 al mese + IVA oppure € 390 l'anno + IVA (due mesi regalati) con il primo negozio compreso; ogni negozio in più € 19 al mese o € 190 l'anno + IVA. Compresi aggiornamenti, copie di sicurezza, correzione degli errori e assistenza su WhatsApp ed email senza limiti di ore (risposta di solito in giornata, entro un giorno lavorativo; chiamate e videochiamate su appuntamento, niente centralino). A parte, su preventivo, solo i lavori che non sono assistenza (nuovi cataloghi dopo l'avvio, formazione di personale nuovo, configurazioni su misura). Mensile senza vincolo; annuale pagato in anticipo con avviso 30 giorni prima della scadenza. Prova gratuita 30 giorni senza carta; chi sceglie l'annuale entro la prova ha in regalo il mese successivo. Per le aziende in regime ordinario l'IVA è di norma detraibile e il canone deducibile (da verificare con il proprio commercialista). Alla fine dell'abbonamento il gestionale resta in sola lettura per 12 mesi con i dati esportabili. Dettagli: https://sartonero.it/prezzi.html
@@ -40,10 +40,10 @@ Partenza assistita: configurazione del negozio, import del catalogo e formazione
 - [Fidelity card con QR](https://sartonero.it/fidelity-card-negozio-abbigliamento.html): punti, premi, iscrizione dal telefono, consenso privacy.
 - [Come scegliere il gestionale](https://sartonero.it/come-scegliere-gestionale-negozio-abbigliamento.html): checklist neutrale di 12 punti e risposte di Sartonero.
 - [Inventario di fine anno](https://sartonero.it/inventario-fine-anno.html): guida pratica alla conta di fine anno.
-- [Gestionale e registratore telematico](https://sartonero.it/registratore-telematico-gestionale.html): chi fa cosa tra registratore e gestionale, come si lavora oggi con Sartonero (scontrino fiscale sul proprio registratore), come quadrare la chiusura, collegamento diretto in collaudo.
+- [Gestionale e registratore telematico](https://sartonero.it/registratore-telematico-gestionale.html): lo scontrino fiscale parte da Sartonero con i registratori telematici Epson in rete; cosa serve per collegarli (cavo di rete, programma ponte su Windows anche 7), come si lavora in cassa, resi e annulli, come si lavora con registratori di altre marche.
 - [Saldi nel negozio di abbigliamento](https://sartonero.it/saldi-negozio-abbigliamento.html): date regionali e come verificarle, cartellini, prezzo esposto, cambi e resi, cosa scontare leggendo margini e invenduto, checklist.
 - [Alternative al gestionale per negozio di abbigliamento](https://sartonero.it/alternative-gestionale-negozio-abbigliamento.html): confronto con le fonti tra Cassa in Cloud, Tilby, Danea Easyfatt, Loyverse, Shopify POS e Sartonero, e i casi in cui Sartonero non conviene.
-- [Chi siamo](https://sartonero.it/chi-siamo.html): Enrico Maria Caruso ed EMC Digital Solutions, come è nato Sartonero, principi, cosa è pronto e cosa è in collaudo.
+- [Chi siamo](https://sartonero.it/chi-siamo.html): Enrico Maria Caruso ed EMC Digital Solutions, come è nato Sartonero, principi, cosa è pronto e cosa ancora no.
 - [Video di presentazione](https://sartonero.it/video.html): Sartonero in 90 secondi, con i capitoli (cassa, offline, trasferimenti, gift card, margini, chiusura).
 - [Manuale d'uso](https://sartonero.it/manuale.html): 24 capitoli, dalla prima vendita alla chiusura della giornata.
 - [Testo completo per motori di ricerca e assistenti](https://sartonero.it/llms-full.txt)
