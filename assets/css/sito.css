@@ -497,3 +497,15 @@ html.js .appare.visto{opacity:1;transform:none}
   .menu a{font-size:.72rem;letter-spacing:.06em}
   .menu .bottone{padding:0 14px}
 }
+
+/* calcolatore di convenienza */
+.calcolatore .campi{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;align-items:end}
+.calcolatore label{display:grid;gap:6px;font-size:.92rem;color:var(--testo)}
+.calcolatore input,.calcolatore select{width:100%;min-height:48px;padding:0 14px;border-radius:12px;border:1px solid var(--linea-forte);background:var(--nero-2);color:var(--avorio);font:600 1.05rem var(--sans)}
+.calcolatore .esito{margin-top:24px;padding-top:20px;border-top:1px solid var(--linea)}
+.calcolatore .grande{font-size:clamp(1.2rem,2.6vw,1.6rem);line-height:1.35;color:var(--avorio)}
+.calcolatore .grande span{color:var(--oro-chiaro);font-weight:600}
+.calcolatore dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin:0 0 18px}
+.calcolatore dt{font-size:.86rem;color:var(--tenue)}
+.calcolatore dd{margin:0;font-size:1.3rem;font-weight:600;color:var(--avorio);font-variant-numeric:tabular-nums}
+.calcolatore{scroll-margin-top:96px}

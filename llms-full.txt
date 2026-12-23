@@ -316,6 +316,14 @@ Per i dettagli passo per passo leggi il capitolo Magazzino, inventario e ordini 
 
 Questa guida è un aiuto pratico per organizzare la conta e non sostituisce le indicazioni del tuo commercialista sugli obblighi fiscali.
 
+## Conviene un gestionale? (https://sartonero.it/conviene-gestionale-negozio-abbigliamento.html)
+Esempio di calcolo, non risultati di un cliente: scontrino medio € 60 IVA inclusa, margine 45%. € 60 / 1,22 = € 49,18; il 45% è € 22,13 di margine per vendita; canone € 39 al mese + IVA / € 22,13 = 1,8, cioè 2 vendite in più al mese per ripagarlo.
+- Quante vendite servono per ripagare un gestionale? Dividi il canone mensile per il margine che ti lascia una vendita. Esempio: con uno scontrino medio di € 60 IVA inclusa e un margine del 45%, ogni vendita lascia circa € 22 senza IVA. Con un canone di € 39 al mese + IVA bastano 2 vendite in più al mese.
+- Come si calcola il ritorno (ROI) di un gestionale? Il ritorno è il margine in più che attribuisci al gestionale, meno il canone, diviso per il canone. Va calcolato sul margine e non sull'incasso, altrimenti il risultato è gonfiato.
+- Sartonero garantisce più vendite? No. Nessun gestionale vende da solo: i risultati dipendono dal negozio e da come lo usi. Per questo il calcolatore parte dai numeri che scrivi tu e la prova gratuita dura 30 giorni.
+- Da dove arriva il guadagno di un gestionale? Di solito da quattro cose: vendite non perse perché trovi la taglia nell'altro negozio, clienti che tornano con punti, gift card e buoni, meno merce ferma perché vedi l'invenduto, e ore risparmiate su conteggi e chiusure.
+- Il calcolo comprende affitto e stipendi? No. Usa il margine sulla merce, cioè prezzo di vendita senza IVA meno costo d'acquisto. Affitto, stipendi, bollette e tasse sono a parte, quindi il margine non è l'utile del negozio.
+
 ## Prezzi (https://sartonero.it/prezzi.html)
 abbonamento tutto incluso, senza costi di attivazione: € 39 al mese + IVA oppure € 390 l'anno + IVA (due mesi regalati) con il primo negozio compreso; ogni negozio in più € 19 al mese o € 190 l'anno + IVA. Compresi aggiornamenti, copie di sicurezza, correzione degli errori e assistenza su WhatsApp ed email senza limiti di ore (risposta di solito in giornata, entro un giorno lavorativo; chiamate e videochiamate su appuntamento, niente centralino). A parte, su preventivo, solo i lavori che non sono assistenza (nuovi cataloghi dopo l'avvio, formazione di personale nuovo, configurazioni su misura). Mensile senza vincolo; annuale pagato in anticipo con avviso 30 giorni prima della scadenza. Prova gratuita 30 giorni senza carta; chi sceglie l'annuale entro la prova ha in regalo il mese successivo. Per le aziende in regime ordinario l'IVA è di norma detraibile e il canone deducibile (da verificare con il proprio commercialista). Alla fine dell'abbonamento il gestionale resta in sola lettura per 12 mesi con i dati esportabili. Dettagli: https://sartonero.it/prezzi.html
 

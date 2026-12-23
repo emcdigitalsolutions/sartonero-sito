@@ -1,6 +1,6 @@
 # Sartonero
 
-Aggiornato: 2026-12-23 · Lingua: italiano · Sito: https://sartonero.it/
+Aggiornato: 2026-12-24 · Lingua: italiano · Sito: https://sartonero.it/
 
 > Sartonero è un gestionale in cloud per negozi di abbigliamento, da uno a tre punti vendita. Funziona dal browser di computer, tablet e telefono, in italiano, e si installa come app sul telefono. È un prodotto di EMC Digital Solutions (Enrico Maria Caruso, Sicilia), nato in un vero negozio di abbigliamento con due punti vendita in Sicilia.
 
@@ -10,6 +10,7 @@ Aggiornato: 2026-12-23 · Lingua: italiano · Sito: https://sartonero.it/
 - Articoli con taglie e colori ed etichette con codice a barre da stampare.
 - Inventario fisico con il lettore, differenze e rettifica delle giacenze.
 - Margini e invenduto per marchio e stagione.
+- Promozioni automatiche in cassa: sconti a tempo e «paghi M prendi N» che partono e finiscono da soli; non si sommano, vince lo sconto più conveniente per il cliente.
 - Fornitori e ordini con griglia taglie per colori e carico della merce.
 - Gift card vendute in cassa o online sul sito del negozio, buoni sconto, merce messa da parte con acconto.
 - Clienti e fidelity con tessera QR e consenso privacy dato dal cliente.
@@ -43,6 +44,7 @@ Partenza assistita: configurazione del negozio, import del catalogo e formazione
 - [Gestionale e registratore telematico](https://sartonero.it/registratore-telematico-gestionale.html): lo scontrino fiscale parte da Sartonero con i registratori telematici Epson in rete (FP-81 II, FP-90 III, TM-T800F) e con la famiglia Axon/Micrelec, Wypos e Posbank con firmware G100 (Hydra SF20, AURA, HELIOS MF20, HELIOS PLUS RT21, DADO RT30, Wypos WYCASH 800 e 1300); cosa serve per collegarli (con la famiglia G100 spesso basta un tablet; con Epson il programma ponte su Windows anche 7), scelta del modello nelle impostazioni, come si lavora in cassa, resi e annulli, come si lavora con registratori di altre marche.
 - [Saldi nel negozio di abbigliamento](https://sartonero.it/saldi-negozio-abbigliamento.html): date regionali e come verificarle, cartellini, prezzo esposto, cambi e resi, cosa scontare leggendo margini e invenduto, checklist.
 - [Alternative al gestionale per negozio di abbigliamento](https://sartonero.it/alternative-gestionale-negozio-abbigliamento.html): confronto con le fonti tra Cassa in Cloud, Tilby, Danea Easyfatt, Loyverse, Shopify POS e Sartonero, e i casi in cui Sartonero non conviene.
+- [Conviene un gestionale? Calcolatore](https://sartonero.it/conviene-gestionale-negozio-abbigliamento.html): quante vendite in più servono per ripagare il canone. Esempio: scontrino medio € 60 IVA inclusa e margine 45% lasciano circa € 22 a vendita, quindi 2 vendite in più al mese ripagano € 39 al mese + IVA.
 - [Chi siamo](https://sartonero.it/chi-siamo.html): Enrico Maria Caruso ed EMC Digital Solutions, come è nato Sartonero, principi, cosa è pronto e cosa ancora no.
 - [Video di presentazione](https://sartonero.it/video.html): Sartonero in 90 secondi, con i capitoli (cassa, offline, trasferimenti, gift card, margini, chiusura).
 - [Manuale d'uso](https://sartonero.it/manuale.html): 24 capitoli, dalla prima vendita alla chiusura della giornata.
