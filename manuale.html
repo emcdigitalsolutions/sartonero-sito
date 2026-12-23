@@ -43,7 +43,7 @@
    "name": "Manuale d'uso di Sartonero: cassa, magazzino, clienti",
    "description": "Manuale d'uso di Sartonero passo per passo: cassa anche offline, resi e cambi, gift card, buoni, fidelity, magazzino per più negozi, chiusura e report.",
    "inLanguage": "it",
-   "dateModified": "2026-11-11",
+   "dateModified": "2026-12-15",
    "image": "https://sartonero.it/assets/img/og-image.jpg",
    "isPartOf": {
     "@type": "WebSite",
@@ -189,8 +189,8 @@
     },
     {
      "@type": "WebPageElement",
-     "name": "23. In arrivo",
-     "url": "https://sartonero.it/manuale.html#in-arrivo"
+     "name": "23. Stampante fiscale",
+     "url": "https://sartonero.it/manuale.html#stampante-fiscale"
     },
     {
      "@type": "WebPageElement",
@@ -329,7 +329,7 @@
           <li><a href="#utenti"><span>20</span>Utenti, commesse e ruoli</a></li>
           <li><a href="#impostazioni"><span>21</span>Impostazioni</a></li>
           <li><a href="#dati"><span>22</span>I tuoi dati e sicurezza</a></li>
-          <li><a href="#in-arrivo"><span>23</span>In arrivo</a></li>
+          <li><a href="#stampante-fiscale"><span>23</span>Stampante fiscale</a></li>
           <li><a href="#assistenza"><span>24</span>Assistenza e domande frequenti</a></li>
         </ol>
       </nav>
@@ -521,7 +521,7 @@
       <section id="scontrino" aria-labelledby="t-scontrino">
         <h2 id="t-scontrino"><span class="cap">8.</span> Scontrino e scontrino regalo</h2>
     <h3>Scontrino di cortesia</h3>
-    <p>Dopo la registrazione si apre la scheda della vendita: premi <strong>«Stampa scontrino»</strong>. Se il titolare ha attivato la stampa automatica, lo scontrino parte da solo. Lo scontrino stampato dal gestionale è un documento <strong>di cortesia, non fiscale</strong>: il collegamento alla stampante fiscale è descritto nel <a href="#in-arrivo">capitolo 23</a>.</p>
+    <p>Dopo la registrazione si apre la scheda della vendita: premi <strong>«Stampa scontrino»</strong>. Se il titolare ha attivato la stampa automatica, lo scontrino parte da solo. Se il negozio ha collegato il <strong>registratore telematico Epson</strong>, lo scontrino è quello <strong>fiscale</strong> e lo stampa il registratore; altrimenti lo scontrino stampato dal gestionale è un documento <strong>di cortesia, non fiscale</strong>. Il collegamento è descritto nel <a href="#stampante-fiscale">capitolo 23</a>.</p>
     <h3>Scontrino regalo</h3>
     <p>È uno scontrino <strong>senza prezzi</strong>, totali, sconti, pagamento né dati del cliente, da mettere nel pacco. Si stampa anche senza connessione.</p>
     <ol class="passi-manuale">
@@ -827,10 +827,18 @@
     </ul>
       </section>
 
-      <section id="in-arrivo" aria-labelledby="t-in-arrivo">
-        <h2 id="t-in-arrivo"><span class="cap">23.</span> In arrivo</h2>
-    <h3>Collegamento alla stampante fiscale <span class="etichetta arrivo">In arrivo</span></h3>
-    <p>Il collegamento diretto tra la cassa e la stampante fiscale (il registratore telematico che invia i corrispettivi all'Agenzia delle Entrate), con emissione dello scontrino fiscale e del documento di reso dal gestionale, è in arrivo e non è ancora disponibile. Nel frattempo lo scontrino fiscale si emette con il proprio registratore e il gestionale stampa lo scontrino di cortesia.</p>
+      <section id="stampante-fiscale" aria-labelledby="t-stampante-fiscale">
+        <span id="in-arrivo"></span>
+        <h2 id="t-stampante-fiscale"><span class="cap">23.</span> Stampante fiscale</h2>
+    <h3>Collegamento al registratore telematico Epson</h3>
+    <p>Sartonero emette direttamente sul registratore telematico (la stampante fiscale che invia i corrispettivi all'Agenzia delle Entrate) lo scontrino della vendita, il documento di reso, l'annullo, la lettura e la chiusura giornaliera. Funziona con i registratori telematici <strong>Epson collegati alla rete del negozio</strong>: FP-81 II RT, FP-90 III RT e TM-T800F, con il servizio web della stampante attivo.</p>
+    <ol class="passi-manuale">
+      <li>Collega il registratore alla rete del negozio con il <strong>cavo di rete</strong> (il solo cavo USB non basta).</li>
+      <li>Il titolare apre <strong>Impostazioni › Collegamento cassa</strong>, sceglie il negozio e scarica il <strong>kit per Windows</strong>, con la guida da stampare.</li>
+      <li>Sul computer della cassa installa il <strong>programma ponte</strong> come spiegato nella guida: va bene anche un computer con Windows 7. «Trova cassa», nel kit, cerca il registratore nella rete e ne legge indirizzo e matricola.</li>
+      <li>Scrive indirizzo e matricola in Sartonero e preme <strong>«Prova collegamento»</strong>; poi una lettura per verificare che stampi.</li>
+    </ol>
+    <p>Reparti e aliquote del registratore li programma il tecnico che lo assiste. Se qualcosa non va, dalla pagina <strong>Assistenza</strong> si avvia una diagnosi che vediamo anche noi. Con registratori di altre marche, oggi non collegabili, lo scontrino fiscale si emette sul registratore e il gestionale stampa lo scontrino di cortesia.</p>
       </section>
 
       <section id="assistenza" aria-labelledby="t-assistenza">
