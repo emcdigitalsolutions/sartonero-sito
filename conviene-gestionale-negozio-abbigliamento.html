@@ -43,13 +43,23 @@
    "description": "Quante vendite in più servono per ripagare un gestionale da € 39 al mese? Calcolatore con i numeri del tuo negozio di abbigliamento ed esempio spiegato.",
    "inLanguage": "it",
    "datePublished": "2026-12-24",
-   "dateModified": "2026-12-24",
+   "dateModified": "2026-12-25",
    "about": {
     "@id": "https://sartonero.it/#software"
    },
    "publisher": {
     "@id": "https://sartonero.it/#organizzazione"
    }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Quando conviene un gestionale per il negozio",
+   "description": "Sarto Nero spiega quante vendite in più servono per ripagare un gestionale da € 39 al mese, con un esempio.",
+   "thumbnailUrl": "https://sartonero.it/assets/img/video-convenienza.jpg",
+   "uploadDate": "2026-12-24T00:00:00+01:00",
+   "duration": "PT1M4S",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/PqAK9uKMiiU",
+   "inLanguage": "it"
   },
   {
    "@type": "WebApplication",
@@ -155,7 +165,7 @@
 
     <span class="numero">Convenienza</span>
     <h1>Un gestionale conviene? <span class="oro">Fai il conto</span> con i tuoi numeri</h1>
-    <p class="aggiornato">Aggiornato il 24 dicembre 2026 · di <a href="https://www.enricomariacaruso.it" rel="author">Enrico Maria Caruso</a>, che ha creato Sartonero insieme a un negozio di abbigliamento con due punti vendita</p>
+    <p class="aggiornato">Aggiornato il 25 dicembre 2026 · di <a href="https://www.enricomariacaruso.it" rel="author">Enrico Maria Caruso</a>, che ha creato Sartonero insieme a un negozio di abbigliamento con due punti vendita</p>
     <p class="attacco">Sartonero costa € 39 al mese + IVA. Con uno scontrino medio di € 60 e un margine del 45%, bastano <strong>2 vendite in più al mese</strong> per ripagarlo. Scrivi i numeri del tuo negozio e guarda il risultato.</p>
 
     <section class="riquadro calcolatore" id="calcolatore" aria-labelledby="t-calcolo">
@@ -200,6 +210,21 @@
       </table>
     </div>
     <p class="nota-piccola">Vendite in più al mese che servono per ripagare il canone, arrotondate per eccesso. Esempi di calcolo, prezzi mensili + IVA.</p>
+
+    <h2>Il conto spiegato da Sarto Nero, in un minuto</h2>
+    <div class="video" id="video-convenienza">
+      <div class="cornice">
+        <button class="video-copertina" type="button" style="background-image:url(/assets/img/video-convenienza.jpg)" aria-label="Guarda il video: quando conviene un gestionale per il negozio"><span><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+    </div>
+    <p class="nota-piccola">Il video si carica da YouTube solo quando premi Play. <a href="https://youtu.be/PqAK9uKMiiU" target="_blank" rel="noopener">Guardalo su YouTube</a>.</p>
+
+    <h2>Poi lo misuri nel gestionale</h2>
+    <p>Nella Dashboard il titolare vede entrate, costo della merce venduta e margine degli ultimi 30 giorni, l'andamento di sei mesi e quanti capi bastano per pagare il canone. Responsabili e commesse non lo vedono.</p>
+    <figure style="margin:0">
+      <img src="/assets/img/schermate/quanto-rende.webp" alt="Riquadro «Quanto ti rende Sartonero» con entrate, costo della merce venduta, margine e grafico di sei mesi del negozio dimostrativo" width="1600" height="602" loading="lazy" style="width:100%;height:auto;border-radius:14px">
+      <figcaption class="nota-piccola">Dati inventati del negozio dimostrativo con due punti vendita, non i risultati di un cliente. <a href="https://demo.sartonero.it/login" target="_blank" rel="noopener">Provalo nella demo</a>.</figcaption>
+    </figure>
 
     <h2>Da dove possono arrivare quelle vendite</h2>
     <ul>
@@ -319,6 +344,15 @@
   }
   ['c-negozi', 'c-ciclo', 'c-scontrino', 'c-margine', 'c-vendite'].forEach(function (i) { $(i).addEventListener('input', calcola); });
   calcola();
+  var copertina = document.querySelector('#video-convenienza .video-copertina');
+  copertina.addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/PqAK9uKMiiU?autoplay=1&rel=0';
+    f.title = 'Quando conviene un gestionale per il negozio';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture';
+    f.allowFullscreen = true;
+    copertina.parentNode.replaceChildren(f);
+  }, { once: true });
 })();
 </script>
 <script src="/assets/js/sito.js" defer></script>
