@@ -1,9 +1,21 @@
 # Sartonero: testo completo per motori di ricerca e assistenti
 
-Fonte ufficiale: https://sartonero.it/ · Aggiornato: 2026-12-23 · Lingua: italiano
+Fonte ufficiale: https://sartonero.it/ · Aggiornato: 2026-12-30 · Lingua: italiano
 
 ## Cos'è
-Sartonero è un gestionale in cloud per negozi di abbigliamento, da uno a tre punti vendita: va bene per un solo negozio ed è pensato anche per chi ne ha due o tre. Si usa dal browser di computer, tablet e telefono, senza programmi da installare, e sul telefono si aggiunge alla schermata Home come un'app. È un prodotto di EMC Digital Solutions di Enrico Maria Caruso (Sicilia). È nato dietro la cassa di un vero negozio di abbigliamento con due punti vendita in Sicilia.
+Sartonero è un gestionale in cloud per negozi di abbigliamento, calzature, borse e accessori in tutta Italia, da uno a tre punti vendita: va bene per un solo negozio ed è pensato anche per chi ne ha due o tre. Si usa dal browser di computer, tablet e telefono, senza programmi da installare, e sul telefono si aggiunge alla schermata Home come un'app. È un prodotto di EMC Digital Solutions di Enrico Maria Caruso (Sicilia). È nato dietro la cassa di un vero negozio di abbigliamento con due punti vendita in Sicilia.
+
+## Per chi è
+- Negozi di abbigliamento in tutta Italia, con un solo punto vendita o con due o tre sedi.
+- Negozi di calzature, borse, cinture, sciarpe e accessori: numeri di scarpe dal 16 al 49, mezzi numeri dal 35,5 al 46,5, cinture da 75 a 125 cm, taglia unica per borse e accessori (disponibili da dicembre 2026).
+- Marchi e produttori di moda con negozi diretti, outlet o spacci aziendali: per la cassa e il magazzino dei punti vendita.
+- Reti in franchising: ogni affiliato ha il suo Sartonero con dati separati e può partire dal catalogo della casa madre. Si comincia da uno o due negozi pilota.
+- Rivenditori, agenti, software house e associazioni del commercio che cercano un gestionale da proporre ai negozi.
+- Configurazione, formazione e assistenza si fanno a distanza, in qualsiasi regione italiana.
+
+## Per chi non è
+- Grandi catene con decine di negozi, o franchising in cui la casa madre deve vedere le vendite di tutti gli affiliati: mancano il cruscotto unico e il calcolo delle royalty.
+- Chi vende soprattutto online o cerca un programma per produzione, contabilità o vendita all'ingrosso.
 
 ## Funzioni disponibili
 - Cassa veloce con lettore di codici a barre, ricerca per nome, sconti, buoni, gift card, pagamento in contanti, carta o misto.
@@ -22,11 +34,11 @@ Sartonero è un gestionale in cloud per negozi di abbigliamento, da uno a tre pu
 - Lettura del codice a barre anche con la fotocamera del telefono o del tablet, senza lettore.
 - App installabile su telefono e tablet con il nome e l'icona del negozio.
 
-## Cosa non c'è ancora
-- Collegamento alla stampante fiscale (registratore telematico): attivo. Due famiglie di registratori telematici. (1) Epson collegati alla rete del negozio (FP-81 II RT, FP-90 III RT, TM-T800F): in uso dal dicembre 2026 in due negozi di abbigliamento in Sicilia; serve un computer Windows alla cassa con il programma ponte gratuito, anche con Windows 7. (2) Famiglia Axon/Micrelec, Wypos e Posbank con firmware G100 (Micrelec Hydra SF20 RT, AURA RT, HELIOS MF20 RT, HELIOS PLUS RT21, DADO RT30, Wypos WYCASH 800 RTW800 e WYCASH 1300 DCR13): tramite le API web della cassa, spesso basta un tablet senza PC; collegamento provato in negozio sulla Micrelec Hydra SF20 RT nel dicembre 2026 con uno scontrino di vendita vero, gli altri modelli si provano all'attivazione. Da Sartonero: scontrino, documento di reso, annullo e chiusura giornaliera (con Epson anche la lettura); nelle impostazioni si sceglie il modello della cassa da un elenco e il collegamento si imposta da sé. Altre marche (RCH, Custom, Ditron, Olivetti) o modelli più vecchi: si verifica il modello all'attivazione; intanto lo scontrino si emette sul proprio registratore e Sartonero stampa lo scontrino di cortesia e lo scontrino regalo.
+## Collegamento al registratore telematico
+- Attivo. Due famiglie di registratori telematici. (1) Epson collegati alla rete del negozio (FP-81 II RT, FP-90 III RT, TM-T800F): in uso dal dicembre 2026 in due negozi di abbigliamento in Sicilia; serve un computer Windows alla cassa con il programma ponte gratuito, anche con Windows 7. (2) Famiglia Axon/Micrelec, Wypos e Posbank con firmware G100 (Micrelec Hydra SF20 RT, AURA RT, HELIOS MF20 RT, HELIOS PLUS RT21, DADO RT30, Wypos WYCASH 800 RTW800 e WYCASH 1300 DCR13): tramite le API web della cassa, spesso basta un tablet senza PC; collegamento provato in negozio sulla Micrelec Hydra SF20 RT nel dicembre 2026 con uno scontrino di vendita vero, gli altri modelli si provano all'attivazione. Da Sartonero: scontrino, documento di reso, annullo e chiusura giornaliera (con Epson anche la lettura); nelle impostazioni si sceglie il modello della cassa da un elenco e il collegamento si imposta da sé. Altre marche (RCH, Custom, Ditron, Olivetti) o modelli più vecchi: si verifica il modello all'attivazione; intanto lo scontrino si emette sul proprio registratore e Sartonero stampa lo scontrino di cortesia e lo scontrino regalo.
 
 ## Come si parte e assistenza
-Partenza assistita: configurazione dei negozi e degli utenti, import del catalogo anche da file CSV e formazione del personale fatte da EMC Digital Solutions. Assistenza via email entro un giorno lavorativo. Prezzo: installazione e gestione annuale della licenza a € 390 l'anno con il primo negozio; ogni negozio in più € 190 l'anno. IVA solo se dovuta, nessuna quota mensile, nessun rinnovo automatico. Compresi aggiornamenti, copie di sicurezza, correzione degli errori e assistenza su WhatsApp ed email senza limiti di ore (risposta di solito in giornata, entro un giorno lavorativo; chiamate e videochiamate su appuntamento, niente centralino). A parte, su preventivo, solo i lavori che non sono assistenza (nuovi cataloghi dopo l'avvio, formazione di personale nuovo, configurazioni su misura). Pagamento anticipato con bonifico; avviso 30 giorni prima della scadenza, poi decide il cliente. Prova gratuita 30 giorni senza carta; chi attiva la licenza entro la prova ha in regalo il mese successivo. Per le aziende in regime ordinario il costo della licenza è di norma deducibile: verificare con il commercialista. Alla fine dell'abbonamento il gestionale resta in sola lettura per 12 mesi con i dati esportabili. Dettagli: https://sartonero.it/prezzi.html
+Partenza assistita: configurazione dei negozi e degli utenti, import del catalogo anche da file CSV e formazione del personale fatte da EMC Digital Solutions. Assistenza via email entro un giorno lavorativo. Prezzo: installazione e gestione annuale della licenza a € 390 l'anno con il primo negozio; ogni negozio in più € 190 l'anno. IVA solo se dovuta, nessuna quota mensile, nessun rinnovo automatico. Compresi aggiornamenti, copie di sicurezza, correzione degli errori e assistenza su WhatsApp ed email senza limiti di ore (risposta di solito in giornata, entro un giorno lavorativo; chiamate e videochiamate su appuntamento, niente centralino). A parte, su preventivo, solo i lavori che non sono assistenza (nuovi cataloghi dopo l'avvio, formazione di personale nuovo, configurazioni su misura). Pagamento anticipato con bonifico; avviso 30 giorni prima della scadenza, poi decide il cliente. Prova gratuita 30 giorni senza carta; chi attiva la licenza entro la prova ha in regalo il mese successivo. Per le aziende in regime ordinario il costo della licenza è di norma deducibile: verificare con il commercialista. Alla fine della licenza il gestionale resta in sola lettura per 12 mesi con i dati esportabili. Dettagli: https://sartonero.it/prezzi.html
 
 ## Dati e sicurezza
 - Dati del gestionale su server in Unione Europea; ogni negozio vede solo i propri dati, accessi separati per ruolo.
@@ -48,6 +60,15 @@ Sì. La cassa continua a vendere anche senza linea: le vendite restano salvate s
 
 ### Posso gestire più negozi con un solo gestionale?
 Sì, Sartonero è pensato per chi ha 2 o 3 punti vendita: giacenze per negozio, trasferimenti di merce e cambi tra negozi leggendo il cartellino. Il titolare vede tutti i negozi, ogni commessa vede solo la cassa del proprio.
+
+### Va bene anche per un negozio di scarpe, borse e accessori?
+Sì. Ci sono i numeri di scarpe dal 16 al 49 con i mezzi numeri dal 35,5 al 46,5, le misure delle cinture e la taglia unica per borse, sciarpe e accessori.
+
+### Sartonero va bene per un franchising o una catena?
+Per i negozi della stessa azienda sì: catalogo unico, giacenze per sede e confronto tra negozi. In un franchising ogni affiliato ha il suo Sartonero con dati separati; non ci sono ancora un cruscotto per la casa madre né il calcolo delle royalty.
+
+### Lavorate in tutta Italia?
+Sì. Sartonero si usa dal browser: configurazione, formazione e assistenza si fanno a distanza in qualsiasi regione.
 
 ### Su quali dispositivi funziona?
 Funziona dal browser di computer, tablet e telefono, senza programmi da installare sul PC. Sul telefono si può aggiungere alla schermata Home come un'app.
@@ -104,6 +125,129 @@ No. Commesse e responsabili lavorano solo sui negozi a cui sono assegnati; solta
 
 #### Posso aggiungere un punto vendita in un secondo momento?
 Sì. Il titolare aggiunge il nuovo negozio dalle impostazioni e assegna le persone che ci lavorano; catalogo e gift card restano unici per tutti i punti vendita.
+
+
+## Gestionale per negozi di scarpe, borse e accessori (https://sartonero.it/gestionale-negozio-scarpe-borse-accessori.html)
+In un negozio di scarpe la domanda è sempre la stessa: «c'è il 38 e mezzo?». Sartonero è un gestionale in cloud per negozi di moda che tiene il conto di ogni numero e di ogni colore, e nello stesso catalogo mette borse, cinture, sciarpe e accessori. Si usa dal browser in tutta Italia, con un solo negozio o con più punti vendita.
+
+- Scarpe dal numero 16 al 49, con i mezzi numeri dal 35,5 al 46,5.
+- Cinture in centimetri, da 75 a 125, ogni 5 cm.
+- Borse, sciarpe, portafogli, ombrelli e valigie in taglia unica, divisi per colore.
+- Ogni numero e colore ha la sua giacenza, il suo codice a barre e la sua etichetta.
+- Prezzo: € 390 l'anno con il primo negozio, installazione compresa; € 190 l'anno per ogni negozio in più.
+
+### Le misure già pronte
+Non devi creare l'elenco dei numeri: lo trovi già nella scheda dell'articolo.
+
+- Cosa vendi | Come si gestisce in Sartonero
+
+- Scarpe da bambino | Numeri interi dal 16 in su
+- Scarpe da donna e da uomo | Numeri interi fino al 49 e mezzi numeri dal 35,5 al 46,5
+- Cinture | Misure da 75 a 125 cm, ogni 5 cm
+- Borse, zaini, portafogli, valigie | Taglia unica, una giacenza per ogni colore
+- Sciarpe, foulard, ombrelli, bigiotteria | Taglia unica, una giacenza per ogni colore
+- Guanti, cappelli, calze | Taglie a lettere, numeri o taglia unica
+
+### Cosa cambia rispetto a un negozio di abbigliamento
+
+#### I mezzi numeri
+Un modello in dodici numeri e tre colori fa trentasei giacenze diverse. Con un quaderno o un foglio di calcolo si sbaglia; con una giacenza per ogni numero vedi subito quali sono finiti e quali sono fermi. Se importi il catalogo da un file, «37.5», «37½» e «37 1/2» vengono riconosciuti come lo stesso numero.
+
+#### Le scale di numeri rotte
+A fine stagione restano spesso solo il 35 e il 41. Il report di margini e invenduto per marchio e stagione aiuta a decidere cosa mettere in saldo prima che la scala si rompa.
+
+#### Scarpa e accessorio nella stessa vendita
+Stivali, cintura e prodotto per la cura si battono insieme alla stessa cassa, con le promozioni «paghi M prendi N» che si applicano da sole. La cassa continua a vendere anche senza internet.
+
+### Come si parte con un negozio di calzature
+
+- Categorie pronte: 27 voci, tra cui sneakers, stivali, stivaletti, sandali, mocassini, décolleté, borse, pochette, zaini, cinture, sciarpe e portafogli. Le carichiamo noi all'avvio, se ce lo chiedi.
+- Catalogo importato da CSV: una riga per ogni numero e colore, con anteprima degli errori prima di confermare.
+- Codici a barre del fornitore: si usano quelli già sulla scatola, oppure si stampano le etichette.
+- Più negozi: se il 39 è finito qui, dalla cassa vedi se c'è nell'altra sede. Il trasferimento resta registrato.
+
+I numeri di scarpe fino al 49, i mezzi numeri e le misure delle cinture sono disponibili da dicembre 2026. Sartonero è nato e lavora ogni giorno in un negozio di abbigliamento.
+
+### Domande frequenti
+#### Sartonero va bene per un negozio di scarpe?
+Sì. Gestisce i numeri dal 16 al 49 e i mezzi numeri dal 35,5 al 46,5, con giacenza e codice a barre per ogni numero e colore. Cassa, resi, cambi, inventario e ordini ai fornitori funzionano come per l'abbigliamento.
+
+#### Posso vendere borse, sciarpe e accessori nello stesso gestionale?
+Sì. Borse, sciarpe, portafogli, ombrelli e valigie si caricano in taglia unica, con una giacenza per ogni colore. Le cinture hanno le misure in centimetri, da 75 a 125.
+
+#### Posso importare il catalogo del mio vecchio programma?
+Sì, se il programma esporta gli articoli in Excel o in CSV. I mezzi numeri scritti con il punto, con la virgola o con la frazione vengono riconosciuti.
+
+#### Sartonero gestisce i numeri inglesi e americani?
+No, oggi i numeri di scarpe sono quelli europei. Se i tuoi fornitori usano numeri UK o US, vanno convertiti prima del caricamento.
+
+#### Quanto costa per un negozio di calzature?
+Come per gli altri negozi: € 390 l'anno con il primo negozio, installazione compresa, e € 190 l'anno per ogni negozio in più. IVA solo se dovuta. La prova è gratuita per 30 giorni.
+
+#### Lavorate in tutta Italia?
+Sì. Sartonero si usa dal browser, quindi configurazione, formazione e assistenza si fanno a distanza in qualsiasi regione.
+
+
+## Gestionale per franchising e reti di negozi (https://sartonero.it/gestionale-franchising-catene-negozi.html)
+Un marchio con i suoi negozi, un'azienda con gli outlet, una rete di affiliati: hanno tutti bisogno di cassa e magazzino in ordine in ogni sede, ma non dello stesso strumento. Questa pagina spiega in quali casi Sartonero, gestionale in cloud per negozi di abbigliamento, calzature e accessori, può servire a una rete in Italia, e in quali conviene un prodotto di fascia più alta.
+
+- Negozi della stessa azienda: un solo catalogo, giacenze per sede, trasferimenti e confronto tra negozi per il titolare.
+- Affiliati con partita IVA propria: ogni affiliato ha il suo Sartonero, con dati separati, e parte dallo stesso catalogo.
+- Oggi Sartonero è provato con reti da uno a tre negozi: per reti più grandi si comincia da pochi negozi pilota.
+- Non calcola royalty e non dà alla casa madre un cruscotto unico sugli affiliati.
+- Costo dei negozi diretti: € 390 l'anno con il primo, € 190 l'anno per ogni altro. Per una rete si fa un preventivo.
+
+### Tre tipi di rete, tre risposte diverse
+
+#### 1. Negozi diretti della stessa azienda
+È il caso più adatto. Tutti i punti vendita hanno la stessa partita IVA e lavorano nello stesso Sartonero: catalogo unico, giacenza divisa per negozio, trasferimenti tra sedi, gift card e fidelity valide ovunque. La direzione vede tutti i negozi, ogni responsabile solo il suo.
+
+#### 2. Marchi e produttori con outlet o spacci aziendali
+Chi produce o distribuisce abbigliamento, scarpe o accessori e vende anche al pubblico può usare Sartonero per i suoi punti vendita. Il catalogo si carica da un file CSV, anche preparato a partire dal programma aziendale. Produzione, contabilità e vendita all'ingrosso restano nei programmi che l'azienda usa già.
+
+#### 3. Franchising con affiliati indipendenti
+Ogni affiliato è un'impresa a sé, con la sua cassa e la sua partita IVA. In Sartonero ha uno spazio separato: vede solo i propri dati e nessun altro affiliato li vede. La casa madre può fornire a tutti lo stesso catalogo in CSV, con codici, taglie e prezzi. I dati di vendita restano dell'affiliato, che può esportarli e condividerli se il contratto lo prevede.
+
+### Cosa c'è e cosa manca
+
+- Cosa serve a una rete | Negozi diretti | Affiliati
+
+- Cassa anche senza internet, resi, cambi e chiusura della giornata | Sì | Sì
+- Stesso catalogo di partenza, importato da CSV | Sì | Sì
+- Giacenze delle altre sedi visibili dalla cassa | Sì | No
+- Trasferimenti di merce tra negozi | Sì | No
+- Report e confronto tra tutti i negozi | Sì | No
+- Gift card e fidelity valide in tutta la rete | Sì | No
+- Calcolo di royalty e contributi pubblicitari | No | No
+
+### Come cominciamo con una rete
+
+- Una chiamata: quanti negozi, quali diretti e quali affiliati, quali registratori di cassa e quali programmi usate già.
+- Uno o due negozi pilota: si parte con la prova gratuita di 30 giorni, con il vostro catalogo.
+- Un preventivo scritto: costo per negozio, avvio, formazione ed eventuali sviluppi su misura.
+- L'estensione agli altri negozi: solo se il pilota convince chi ci lavora.
+
+### Quando conviene un altro prodotto
+Se hai decine di negozi, se la casa madre deve vedere ogni sera le vendite di tutti gli affiliati o se servono royalty e riassortimenti automatici, cerca un gestionale nato per le grandi catene. Meglio saperlo prima: nel confronto tra gestionali trovi le famiglie di prodotti disponibili.
+
+### Domande frequenti
+#### Sartonero si può usare in un franchising?
+Sì, con un limite: ogni affiliato ha il suo Sartonero con dati separati e può partire dal catalogo della casa madre. Oggi non ci sono un cruscotto unico per la casa madre né il calcolo delle royalty.
+
+#### Quanti negozi può gestire?
+Sartonero è provato con aziende da uno a tre negozi. Per reti più grandi si parte con uno o due negozi pilota e si decide dopo la prova.
+
+#### La casa madre vede le vendite degli affiliati?
+No. I dati di ogni affiliato sono separati. L'affiliato può esportarli in CSV e condividerli, se il contratto di affiliazione lo prevede.
+
+#### Quanto costa per una rete di negozi?
+Per i negozi della stessa azienda € 390 l'anno con il primo, installazione compresa, e € 190 l'anno per ogni altro. IVA solo se dovuta. Per affiliati e reti più grandi si fa un preventivo.
+
+#### Un produttore può usarlo per i suoi outlet aziendali?
+Sì, per la cassa e il magazzino dei punti vendita. Produzione, contabilità e vendita all'ingrosso restano nei programmi che l'azienda usa già.
+
+#### Seguite reti in tutta Italia?
+Sì. Configurazione, formazione e assistenza si fanno a distanza, in qualsiasi regione.
 
 
 ## Magazzino taglie e colori (https://sartonero.it/magazzino-taglie-colori.html)
@@ -224,6 +368,12 @@ Per chi è: agenti di commercio e rappresentanti del settore moda e abbigliament
 ### Segnalatori
 Per chi è: chiunque conosca titolari di negozi di abbigliamento (fornitori, commercialisti, grafici, fotografi, clienti, amici e parenti). Cosa fanno: chiedono al negoziante se è d'accordo a essere contattato e segnalano il negozio con un recapito. Cosa ricevono: un compenso per ogni negozio segnalato che diventa cliente, senza obblighi di vendita né di assistenza. Condizioni economiche su richiesta.
 
+### Collaborazioni tra aziende
+- Marchi, catene e franchising: Volete lo stesso gestionale nei vostri negozi, diretti o affiliati? Si comincia da uno o due negozi pilota. Leggete prima cosa fa e cosa no.
+- Rivenditori e tecnici di registratori: Sartonero comanda i registratori Epson in rete e la famiglia con firmware G100. Voi seguite il registratore, noi il gestionale.
+- Software house e agenzie web: I vostri clienti hanno un negozio di moda e vi chiedono cassa e magazzino? Voi tenete il sito o la contabilità, noi il punto vendita.
+- Associazioni e consulenti del commercio: Possiamo presentare Sartonero ai vostri associati, con una dimostrazione a distanza e risposte sincere su cosa serve a un piccolo negozio.
+
 ### Cosa diamo ai partner
 Formazione su Sartonero e su come presentarlo; kit di vendita (video da 90 secondi e versione verticale, schermate, guide pratiche, manuale d'uso); demo pubblica https://demo.sartonero.it/login; supporto nelle prime presentazioni (ci colleghiamo con il partner per le domande tecniche); assistenza ai negozi seguita da noi (configurazione, import del catalogo, formazione del personale, assistenza via email entro un giorno lavorativo).
 
@@ -325,7 +475,7 @@ Esempio di calcolo, non risultati di un cliente: scontrino medio € 60 IVA incl
 - Il calcolo comprende affitto e stipendi? No. Usa il margine sulla merce, cioè prezzo di vendita senza IVA meno costo d'acquisto. Affitto, stipendi, bollette e tasse sono a parte, quindi il margine non è l'utile del negozio.
 
 ## Prezzi (https://sartonero.it/prezzi.html)
-installazione e gestione annuale della licenza a € 390 l'anno con il primo negozio; ogni negozio in più € 190 l'anno. IVA solo se dovuta, nessuna quota mensile, nessun rinnovo automatico. Compresi aggiornamenti, copie di sicurezza, correzione degli errori e assistenza su WhatsApp ed email senza limiti di ore (risposta di solito in giornata, entro un giorno lavorativo; chiamate e videochiamate su appuntamento, niente centralino). A parte, su preventivo, solo i lavori che non sono assistenza (nuovi cataloghi dopo l'avvio, formazione di personale nuovo, configurazioni su misura). Pagamento anticipato con bonifico; avviso 30 giorni prima della scadenza, poi decide il cliente. Prova gratuita 30 giorni senza carta; chi attiva la licenza entro la prova ha in regalo il mese successivo. Per le aziende in regime ordinario il costo della licenza è di norma deducibile: verificare con il commercialista. Alla fine dell'abbonamento il gestionale resta in sola lettura per 12 mesi con i dati esportabili. Dettagli: https://sartonero.it/prezzi.html
+installazione e gestione annuale della licenza a € 390 l'anno con il primo negozio; ogni negozio in più € 190 l'anno. IVA solo se dovuta, nessuna quota mensile, nessun rinnovo automatico. Compresi aggiornamenti, copie di sicurezza, correzione degli errori e assistenza su WhatsApp ed email senza limiti di ore (risposta di solito in giornata, entro un giorno lavorativo; chiamate e videochiamate su appuntamento, niente centralino). A parte, su preventivo, solo i lavori che non sono assistenza (nuovi cataloghi dopo l'avvio, formazione di personale nuovo, configurazioni su misura). Pagamento anticipato con bonifico; avviso 30 giorni prima della scadenza, poi decide il cliente. Prova gratuita 30 giorni senza carta; chi attiva la licenza entro la prova ha in regalo il mese successivo. Per le aziende in regime ordinario il costo della licenza è di norma deducibile: verificare con il commercialista. Alla fine della licenza il gestionale resta in sola lettura per 12 mesi con i dati esportabili. Dettagli: https://sartonero.it/prezzi.html
 
 ## Gestionale e registratore telematico (https://sartonero.it/registratore-telematico-gestionale.html)
 Il registratore telematico emette lo scontrino fiscale (documento commerciale), memorizza i corrispettivi e li invia all'Agenzia delle Entrate; il gestionale tiene magazzino per taglia e colore, incassi, resi e chiusura. Con Sartonero lo scontrino fiscale parte dal gestionale su due famiglie di registratori telematici: (1) Epson collegati alla rete del negozio (FP-81 II RT, FP-90 III RT, TM-T800F); (2) famiglia Axon/Micrelec, Wypos e Posbank con firmware G100, tramite le API web della cassa — Micrelec Hydra SF20 RT, AURA RT, HELIOS MF20 RT, HELIOS PLUS RT21, DADO RT30, Wypos WYCASH 800 (RTW800) e WYCASH 1300 (DCR13). La commessa registra la vendita e il registratore stampa e trasmette, senza doppia digitazione; dal gestionale partono anche documento di reso (con il riferimento allo scontrino originale), annullo nello stesso giorno e chiusura giornaliera (con Epson anche la lettura). Il collegamento è già provato in negozio, con scontrini veri, su registratori Epson e sulla Micrelec Hydra SF20 RT. Nelle impostazioni si sceglie il modello della cassa da un elenco e il collegamento si imposta da sé: resta da indicare l'indirizzo della cassa nella rete. Con la famiglia G100 spesso basta un tablet o un telefono sulla stessa rete, senza un PC; con Epson serve il cavo di rete sul registratore e, sul computer Windows della cassa (anche Windows 7), il programma ponte gratuito scaricabile da Impostazioni › Collegamento cassa, con «Trova cassa» che cerca il registratore nella rete. Reparti e aliquote li programma il tecnico. Con registratori di altre marche (RCH, Custom, Ditron, Olivetti) o modelli più vecchi si verifica il modello all'attivazione; nel frattempo il negozio batte lo scontrino sul proprio registratore e il gestionale stampa lo scontrino di cortesia e lo scontrino regalo (non fiscali); la chiusura si fa quadrare confrontando i totali per forma di pagamento e il numero delle vendite. Il codice lotteria oggi non si inserisce da Sartonero; il collegamento tra POS e registratore riguarda il registratore, non il gestionale.

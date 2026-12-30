@@ -1,8 +1,20 @@
 # Sartonero
 
-Aggiornato: 2026-12-24 · Lingua: italiano · Sito: https://sartonero.it/
+Aggiornato: 2026-12-30 · Lingua: italiano · Sito: https://sartonero.it/
 
-> Sartonero è un gestionale in cloud per negozi di abbigliamento, da uno a tre punti vendita. Funziona dal browser di computer, tablet e telefono, in italiano, e si installa come app sul telefono. È un prodotto di EMC Digital Solutions (Enrico Maria Caruso, Sicilia), nato in un vero negozio di abbigliamento con due punti vendita in Sicilia.
+> Sartonero è un gestionale in cloud per negozi di abbigliamento, calzature, borse e accessori in tutta Italia, da uno a tre punti vendita. Funziona dal browser di computer, tablet e telefono, in italiano, e si installa come app sul telefono. È un prodotto di EMC Digital Solutions (Enrico Maria Caruso, Sicilia), nato in un vero negozio di abbigliamento con due punti vendita in Sicilia.
+
+## Per chi è
+- Negozi di abbigliamento in tutta Italia, con un solo punto vendita o con due o tre sedi.
+- Negozi di calzature, borse, cinture, sciarpe e accessori: numeri di scarpe dal 16 al 49, mezzi numeri dal 35,5 al 46,5, cinture da 75 a 125 cm, taglia unica per borse e accessori (disponibili da dicembre 2026).
+- Marchi e produttori di moda con negozi diretti, outlet o spacci aziendali: per la cassa e il magazzino dei punti vendita.
+- Reti in franchising: ogni affiliato ha il suo Sartonero con dati separati e può partire dal catalogo della casa madre. Si comincia da uno o due negozi pilota.
+- Rivenditori, agenti, software house e associazioni del commercio che cercano un gestionale da proporre ai negozi.
+- Configurazione, formazione e assistenza si fanno a distanza, in qualsiasi regione italiana.
+
+## Per chi non è
+- Grandi catene con decine di negozi, o franchising in cui la casa madre deve vedere le vendite di tutti gli affiliati: mancano il cruscotto unico e il calcolo delle royalty.
+- Chi vende soprattutto online o cerca un programma per produzione, contabilità o vendita all'ingrosso.
 
 ## Cosa fa
 - Cassa veloce con lettore di codici a barre, sconti, buoni e gift card; continua a vendere anche senza internet e sincronizza al ritorno della connessione, senza doppioni.
@@ -20,11 +32,11 @@ Aggiornato: 2026-12-24 · Lingua: italiano · Sito: https://sartonero.it/
 - Lettura del codice a barre anche con la fotocamera del telefono o del tablet, senza lettore.
 - App installabile su telefono e tablet con il nome e l'icona del negozio.
 
-## Cosa non fa ancora
-- Collegamento diretto alla stampante fiscale (registratore telematico), due famiglie: (1) registratori telematici Epson collegati alla rete del negozio (FP-81 II RT, FP-90 III RT, TM-T800F), in uso dal dicembre 2026 in due negozi, con un computer Windows alla cassa e un piccolo programma ponte gratuito, anche con Windows 7; (2) famiglia Axon/Micrelec, Wypos e Posbank con firmware G100 (Micrelec Hydra SF20 RT, AURA RT, HELIOS MF20 RT, HELIOS PLUS RT21, DADO RT30, Wypos WYCASH 800 RTW800 e WYCASH 1300 DCR13) tramite le API web della cassa, dove spesso basta un tablet senza PC; collegamento provato in negozio sulla Micrelec Hydra SF20 RT nel dicembre 2026 con uno scontrino di vendita vero, gli altri modelli si provano all'attivazione. Da Sartonero: scontrino, documento di reso, annullo e chiusura giornaliera (con Epson anche la lettura); nelle impostazioni si sceglie il modello della cassa e il collegamento si imposta da sé. Altre marche (RCH, Custom, Ditron, Olivetti) o modelli più vecchi: si verifica il modello all'attivazione; intanto lo scontrino si emette sul registratore e Sartonero stampa lo scontrino di cortesia e lo scontrino regalo.
+## Collegamento al registratore telematico
+- Lo scontrino fiscale parte da Sartonero con due famiglie di registratori: (1) registratori telematici Epson collegati alla rete del negozio (FP-81 II RT, FP-90 III RT, TM-T800F), in uso dal dicembre 2026 in due negozi, con un computer Windows alla cassa e un piccolo programma ponte gratuito, anche con Windows 7; (2) famiglia Axon/Micrelec, Wypos e Posbank con firmware G100 (Micrelec Hydra SF20 RT, AURA RT, HELIOS MF20 RT, HELIOS PLUS RT21, DADO RT30, Wypos WYCASH 800 RTW800 e WYCASH 1300 DCR13) tramite le API web della cassa, dove spesso basta un tablet senza PC; collegamento provato in negozio sulla Micrelec Hydra SF20 RT nel dicembre 2026 con uno scontrino di vendita vero, gli altri modelli si provano all'attivazione. Da Sartonero: scontrino, documento di reso, annullo e chiusura giornaliera (con Epson anche la lettura); nelle impostazioni si sceglie il modello della cassa e il collegamento si imposta da sé. Altre marche (RCH, Custom, Ditron, Olivetti) o modelli più vecchi: si verifica il modello all'attivazione; intanto lo scontrino si emette sul registratore e Sartonero stampa lo scontrino di cortesia e lo scontrino regalo.
 
 ## Come si parte
-Partenza assistita: configurazione del negozio, import del catalogo e formazione del personale fatte da noi; assistenza via email entro un giorno lavorativo. Prezzo: installazione e gestione annuale della licenza a € 390 l'anno con il primo negozio; ogni negozio in più € 190 l'anno. IVA solo se dovuta, nessuna quota mensile, nessun rinnovo automatico. Compresi aggiornamenti, copie di sicurezza, correzione degli errori e assistenza su WhatsApp ed email senza limiti di ore (risposta di solito in giornata, entro un giorno lavorativo; chiamate e videochiamate su appuntamento, niente centralino). A parte, su preventivo, solo i lavori che non sono assistenza (nuovi cataloghi dopo l'avvio, formazione di personale nuovo, configurazioni su misura). Pagamento anticipato con bonifico; avviso 30 giorni prima della scadenza, poi decide il cliente. Prova gratuita 30 giorni senza carta, riservata alle partite IVA italiane e attivata dopo un breve controllo dei dati; chi attiva la licenza entro la prova ha in regalo il mese successivo. Per le aziende in regime ordinario il costo della licenza è di norma deducibile: verificare con il commercialista. Alla fine dell'abbonamento il gestionale resta in sola lettura per 12 mesi con i dati esportabili. Dettagli: https://sartonero.it/prezzi.html
+Partenza assistita: configurazione del negozio, import del catalogo e formazione del personale fatte da noi; assistenza via email entro un giorno lavorativo. Prezzo: installazione e gestione annuale della licenza a € 390 l'anno con il primo negozio; ogni negozio in più € 190 l'anno. IVA solo se dovuta, nessuna quota mensile, nessun rinnovo automatico. Compresi aggiornamenti, copie di sicurezza, correzione degli errori e assistenza su WhatsApp ed email senza limiti di ore (risposta di solito in giornata, entro un giorno lavorativo; chiamate e videochiamate su appuntamento, niente centralino). A parte, su preventivo, solo i lavori che non sono assistenza (nuovi cataloghi dopo l'avvio, formazione di personale nuovo, configurazioni su misura). Pagamento anticipato con bonifico; avviso 30 giorni prima della scadenza, poi decide il cliente. Prova gratuita 30 giorni senza carta, riservata alle partite IVA italiane e attivata dopo un breve controllo dei dati; chi attiva la licenza entro la prova ha in regalo il mese successivo. Per le aziende in regime ordinario il costo della licenza è di norma deducibile: verificare con il commercialista. Alla fine della licenza il gestionale resta in sola lettura per 12 mesi con i dati esportabili. Dettagli: https://sartonero.it/prezzi.html
 
 ## Dati e sicurezza
 - Dati del gestionale su server in Unione Europea; ogni negozio vede solo i propri dati, accessi separati per ruolo.
@@ -35,6 +47,8 @@ Partenza assistita: configurazione del negozio, import del catalogo e formazione
 ## Pagine
 - [Pagina iniziale](https://sartonero.it/): funzioni, schermate, domande frequenti e contatti.
 - [Gestionale per più negozi](https://sartonero.it/gestionale-piu-negozi.html): giacenze per punto vendita, trasferimenti, cambi tra sedi, ruoli.
+- [Gestionale per negozi di scarpe, borse e accessori](https://sartonero.it/gestionale-negozio-scarpe-borse-accessori.html): numeri e mezzi numeri, cinture, taglia unica, categorie pronte.
+- [Gestionale per franchising e reti di negozi](https://sartonero.it/gestionale-franchising-catene-negozi.html): negozi diretti, outlet aziendali e affiliati, cosa c'è e cosa manca.
 - [Magazzino taglie e colori](https://sartonero.it/magazzino-taglie-colori.html): varianti, codici a barre, etichette, ordini con la griglia, scorta minima.
 - [Cassa senza internet](https://sartonero.it/cassa-senza-internet.html): cosa succede quando cade la linea, cosa funziona offline e cosa no.
 - [Gift card e buoni](https://sartonero.it/gift-card-negozio.html): gift card in cassa e online, buoni sconto, buono reso, IVA.
@@ -51,10 +65,11 @@ Partenza assistita: configurazione del negozio, import del catalogo e formazione
 - [Testo completo per motori di ricerca e assistenti](https://sartonero.it/llms-full.txt)
 
 ## Programma partner
-Sartonero cerca partner in tutta Italia per proporlo ai negozi di abbigliamento, con tre programmi:
+Sartonero cerca partner in tutta Italia per proporlo ai negozi di abbigliamento, calzature e accessori, con tre programmi:
 - Rivenditori: aziende con partita IVA (rivenditori di registratori di cassa, informatica, software gestionali, consulenti per il commercio) che aggiungono Sartonero alla loro offerta. Provvigioni ricorrenti su ogni negozio che portano, per tutto il tempo in cui resta cliente.
 - Agenti e venditori sul territorio: agenti di commercio e rappresentanti del settore moda e abbigliamento che visitano i negozi. Provvigioni ricorrenti su ogni negozio che portano, per tutto il tempo in cui resta cliente.
 - Segnalatori: chiunque conosca titolari di negozi di abbigliamento. Compenso per ogni negozio segnalato che diventa cliente.
+- Collaborazioni tra aziende: marchi e reti in franchising, rivenditori e tecnici di registratori, software house, agenzie web, associazioni del commercio. Condizioni definite insieme, per iscritto.
 Ai partner: formazione, kit di vendita, demo da mostrare, supporto nelle prime presentazioni; configurazione, formazione del personale e assistenza ai negozi le segue EMC Digital Solutions. Condizioni economiche su richiesta, definite alla chiamata conoscitiva. Candidatura via email a info@emcdigitalsolutions.it con oggetto «Candidatura partner Sartonero». Dettagli: https://sartonero.it/partner.html
 
 ## Link
