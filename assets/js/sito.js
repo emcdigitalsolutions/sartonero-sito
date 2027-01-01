@@ -12,6 +12,10 @@ document.addEventListener('DOMContentLoaded', () => {
   // anno automatico
   document.querySelectorAll('[data-anno]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 
+  // promozioni: dopo l'ultimo giorno (data-fino, compreso, ora italiana) spariscono da sole
+  const oggi = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Rome' }).format(new Date());
+  document.querySelectorAll('[data-fino]').forEach((el) => { if (oggi > el.dataset.fino) el.remove(); });
+
   // testata che si scurisce allo scorrimento
   const testata = document.querySelector('.testata');
   const aggiorna = () => testata && testata.classList.toggle('scorsa', window.scrollY > 24);

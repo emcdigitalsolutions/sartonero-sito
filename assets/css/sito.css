@@ -509,3 +509,17 @@ html.js .appare.visto{opacity:1;transform:none}
 .calcolatore dt{font-size:.86rem;color:var(--tenue)}
 .calcolatore dd{margin:0;font-size:1.3rem;font-weight:600;color:var(--avorio);font-variant-numeric:tabular-nums}
 .calcolatore{scroll-margin-top:96px}
+
+/* voci del menu mostrate solo nel menu del telefono */
+@media (min-width:861px){.menu .solo-telefono{display:none}}
+
+/* promozioni */
+.promo .contenitore{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.promo{scroll-margin-top:70px}
+.promo-foto img{border-radius:var(--raggio);box-shadow:var(--ombra);width:100%}
+.promo ol{padding-left:1.3em;margin:0 0 1.6em}.promo li{margin:.35em 0}.promo li::marker{color:var(--oro);font-weight:600}
+.promo strong{color:var(--avorio)}
+.promo .codice{display:inline-block;color:var(--nero);background:var(--grad-oro);border-radius:7px;padding:0 .55em;letter-spacing:.06em}
+.promo .nota-piccola{margin-top:1.4em}
+.promo-richiamo{margin:1.1em 0 0}.promo-richiamo b{color:var(--avorio)}
+@media (max-width:860px){.promo .contenitore{grid-template-columns:1fr}}
